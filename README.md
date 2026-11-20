@@ -1,4 +1,4 @@
-# Automated_INVENTORY-_REPORT_Inprocess....
+# Automated_INVENTORY-_REPORT_Inprocess....GoogleSheet
 It automatically tracks and updates stock details, reduces manual work, and ensures real-time, error-free inventory management.
 It automatically tracks and updates stock details, reduces manual work, and ensures real-time, error-free inventory management.
 
